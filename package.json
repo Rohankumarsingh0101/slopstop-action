@@ -1,0 +1,28 @@
+{
+  "name": "slopstop-action",
+  "version": "1.0.0",
+  "description": "GitHub Action to automatically triage low-quality issues",
+  "main": "index.js",
+  "scripts": {
+    "build": "ncc build index.js -o dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "github-action",
+    "issue-triage",
+    "automation",
+    "quality-control"
+  ],
+  "author": "SlopStop Contributors",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.1",
+    "@actions/github": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.4"
+  }
+}

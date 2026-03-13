@@ -1,0 +1,20 @@
+name: 'SlopStop'
+description: 'Automatically triage low-quality GitHub issues by detecting missing details and generic bug reports'
+author: 'SlopStop Contributors'
+branding:
+  icon: 'shield'
+  color: 'red'
+
+inputs:
+  github-token:
+    description: 'GitHub token for API access'
+    required: true
+    default: ${{ github.token }}
+  label-name:
+    description: 'Label to add to low-quality issues'
+    required: false
+    default: 'needs-details'
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
